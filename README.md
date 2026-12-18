@@ -3,6 +3,17 @@
 
 Paced LinkedIn outreach for the Cloud Hill Capital team. Sends blank connection requests to investors from a Google Sheet or works through existing connections, then sends one personalised first message to people who are connected and not yet contacted.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add bruno-erckmam/cloud-hill-capital-linkedin-outreach
+/plugin install cloud-hill-capital-linkedin-general-outreach@cloud-hill-capital
+```
+
+In Claude desktop (Cowork): download this repo as a ZIP, rename it to `.plugin` and install it from the plugin menu.
+
 ## Start
 
 After installing, type: **initiate linkedin outreach**
