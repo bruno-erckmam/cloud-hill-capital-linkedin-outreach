@@ -1,0 +1,15 @@
+{
+  "name": "cloud-hill-capital-linkedin-general-outreach",
+  "version": "0.2.0",
+  "description": "Cloud Hill Capital LinkedIn General Outreach: paced blank connection requests and personalised first messages to investors, with checks against existing LinkedIn chats and Gmail history. Start it by typing \"initiate linkedin outreach\".",
+  "author": {
+    "name": "Bruno Erckmam"
+  },
+  "keywords": [
+    "linkedin",
+    "outreach",
+    "investors",
+    "family offices",
+    "cloud hill capital"
+  ]
+}
