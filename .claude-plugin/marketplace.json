@@ -1,0 +1,11 @@
+{
+  "name": "cloud-hill-capital",
+  "owner": { "name": "Bruno Erckmam" },
+  "plugins": [
+    {
+      "name": "cloud-hill-capital-linkedin-general-outreach",
+      "source": "./",
+      "description": "Paced LinkedIn connection requests and personalised first messages to investors, with LinkedIn-chat and Gmail dedupe checks."
+    }
+  ]
+}
